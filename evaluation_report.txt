@@ -1,0 +1,16 @@
+Top-1 Accuracy: 17.18%
+Top-2 Accuracy: 86.88%
+
+              precision    recall  f1-score   support
+
+       angry       0.00      0.00      0.00       958
+     disgust       0.00      0.00      0.00       111
+        fear       0.00      0.00      0.00      1024
+       happy       0.00      0.00      0.00      1774
+     neutral       0.17      1.00      0.29      1233
+         sad       0.00      0.00      0.00      1247
+    surprise       0.00      0.00      0.00       831
+
+    accuracy                           0.17      7178
+   macro avg       0.02      0.14      0.04      7178
+weighted avg       0.03      0.17      0.05      7178
